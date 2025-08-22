@@ -1,0 +1,231 @@
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  padding-top: 60px;
+}
+
+.title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: bold;
+  padding-bottom: 10px;
+  text-shadow: 3px 3px 5px rgba(0,0,0,0.3);
+}
+.aboutstrong strong{
+  padding-right: 30px;
+}
+.highlight {
+  color: #c0392b;
+}
+
+.icon {
+  text-align: center;
+  margin: 10px 0;
+  color: #333;
+}
+
+.intro {
+  font-size: 18px;
+  margin: 20px auto;
+  max-width: 900px;
+  text-align: center;
+  line-height: 1.6;
+  color: #444;
+    font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.name {
+  color: #c0392b;
+}
+
+.desc {
+  font-size: 18px;
+  color: #444;
+  max-width: 900px;
+  text-align: center;
+  margin: 10px auto 30px;
+  line-height: 1.6;
+    font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Personal Details */
+.personal {
+  flex: 1 1 250px;
+}
+
+.personal h2 {
+  color: #8b0000;
+  margin-bottom: 15px;
+}
+
+.personal ul {
+  list-style: none;
+  font-size: 0.95rem;
+  line-height: 1.6;
+    font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+/* Skills */
+.skills {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+}
+
+.skills h2 {
+  color: #8b0000;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* This is the new row container for the skill bars */
+.skills-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px; /* spacing between skills */
+  flex-wrap: wrap;
+}
+
+.skill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar-container {
+  height: 100px;
+  width: 30px;
+  background-color: #FCF7F8;
+  border-radius: 5px;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.bar {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  background-color: #6D8B9A;
+  border-radius: 5px 5px 0 0;
+}
+
+.skill i {
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  color: #333;
+  
+}
+
+.skill span {
+  font-size: 0.8rem;
+}
+
+/* Interests */
+.interests {
+  flex: 1 1 300px;
+}
+
+.interests h2 {
+  color: #8b0000;
+  margin-bottom: 15px;
+}
+
+.icons {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* 3 icons per row */
+  gap: 10px;
+}
+
+.icons div {
+  background-color: #BDDDE7;
+  padding: 10px;
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.2s;
+}
+
+.icons div:hover {
+  background-color: #dcdcdc;
+}
+
+.icons i {
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+  color: #34495e;
+}
+
+/* Responsive */
+@media screen and (max-width: 768px) {
+  .grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+   .skills-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    gap: 20px 30px; /* vertical and horizontal spacing */
+    justify-items: center; /* center each skill item */
+  }
+
+  .skill {
+    width: 100%;
+    max-width: 120px; /* control item width to avoid overflow */
+  }
+
+  .interests .icons {
+    justify-content: center;
+  }
+  .interests {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+   .skills {
+    margin-top: 0 !important;   /* remove top margin */
+    padding-top: 0 !important;  /* remove top padding */
+  }
+
+  .icons {
+    justify-content: center;
+  }
+   .personal {
+    text-align: center;        /* center text */
+    display: flex;
+    flex-direction: column;    /* stack items vertically */
+    align-items: center;       /* center horizontally */
+  }
+
+  .personal ul {
+    padding: 0;                 /* remove default list padding */
+  }
+
+}

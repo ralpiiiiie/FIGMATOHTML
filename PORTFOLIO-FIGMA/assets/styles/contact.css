@@ -1,0 +1,196 @@
+.contact-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px;
+    gap: 40px;
+}
+
+/* LEFT SIDE */
+.contact-left {
+    text-align: left;
+    flex: 1;
+}
+
+.profile-circle {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #BDDDE7 60%, transparent 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.contact-left h2 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.job-title {
+    font-style: italic;
+    margin-bottom: 15px;
+    font-weight: bold;
+      font-family: "Libertinus Sans", sans-serif;
+  
+  font-style: normal;
+
+}
+
+.info-title {
+    font-weight: bold;
+    margin-bottom: 10px;  font-family: "Libertinus Sans", sans-serif;
+  
+  font-style: normal;
+
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 1rem;
+    
+}
+
+.info-item i {
+    font-size: 1.2rem;
+    color: #000;
+    margin-right: 10px;
+}
+
+.info-item a {
+    color: #b00020;
+    text-decoration: none;
+    word-break: break-word;
+      font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+/* RIGHT SIDE */
+.contact-right {
+    flex: 1;
+}
+
+.contact-right h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.red {
+    color: #b00020;
+}
+
+.form-box {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+
+input, textarea {
+    border: 2px solid #000;
+    border-radius: 10px;
+    padding: 8px;
+    font-family: 'Times New Roman', serif;
+    font-size: 1rem;
+    width: 100%;
+}
+
+textarea {
+    height: 100px;
+    resize: none;
+}
+
+.note {
+    margin-top: 15px;
+    font-size: 0.9rem;
+      font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+.contactbg {
+    background-image: url('../images/imagebackground.jpg');
+    
+ background-repeat: no-repeat;
+  background-blend-mode: multiply; /* or overlay, screen, etc. */
+ background-position: center;
+ background-size: cover;
+}
+.submit-btn {
+    background-color: #90e0ef;
+    color: black;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 10px;
+
+    /* Center horizontally */
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #b00020;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .contact-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .contact-left, .contact-right {
+        flex: unset;
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .profile-circle {
+        margin: auto;
+    }
+    .contact-left {
+    text-align: center;       /* center text horizontally */
+    display: flex;
+    flex-direction: column;
+    align-items: center;      /* center flex children */
+  }
+
+  .info-item {
+    justify-content: center;  /* center icons + text */
+  }
+}
